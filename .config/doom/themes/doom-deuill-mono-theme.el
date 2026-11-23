@@ -118,13 +118,17 @@ Can be an integer to determine the exact padding."
    ;; fill column indicator
    (fill-column-indicator :foreground base3)
 
+   ;; org
+   (org-block            :inherit 'hl-line :extend t)
+   (org-block-background :inherit 'hl-line :extend t)
+
    ;; transient
-   (transient-key :foreground red)
-   (transient-key-noop :foreground base5)
-   (transient-key-stay :inherit 'transient-key)
-   (transient-key-exit :inherit 'transient-key :weight 'bold)
+   (transient-argument  :foreground red :weight 'bold)
+   (transient-key       :foreground red)
+   (transient-key-noop  :foreground base5)
+   (transient-key-stay  :inherit 'transient-key)
+   (transient-key-exit  :inherit 'transient-key :weight 'bold)
    (transient-key-stack :inherit 'transient-key-exit)
-   (transient-argument :foreground red :weight 'bold)
 
    ;; diff
    (diff-changed        :background base1 :foreground base8)
@@ -143,19 +147,19 @@ Can be an integer to determine the exact padding."
    (ediff-current-diff-B :background base5 :foreground base8 :extend t)
 
    ;; magit
-   (magit-diff-base                   :background base1  :foreground base8 :extend t)
-   (magit-diff-base-highlight         :background base2  :foreground base8 :extend t)
-   (magit-diff-added                  :background base1  :foreground base8 :extend t)
-   (magit-diff-added-highlight        :background base5  :foreground base1 :extend t)
-   (magit-diff-removed                :background base1  :foreground base5 :extend t)
-   (magit-diff-removed-highlight      :background base3  :foreground base5 :extend t)
-   (magit-diff-context                :background bg-alt :foreground fg    :extend t)
-   (magit-diff-context-highlight      :background bg     :foreground fg    :extend t)
-   (magit-diff-file-heading           :foreground red :weight 'bold :extend t)
-   (magit-diff-file-heading-selection :background base6 :foreground bg :weight 'bold :extend t)
-   (magit-diff-hunk-heading           :background base6 :foreground bg-alt :extend t)
-   (magit-diff-hunk-heading-highlight :background base7 :foreground bg :weight 'bold :extend t)
-   (magit-header-line                 :background base6 :foreground base1 :weight 'bold)
+   (magit-diff-base                   :background base1  :foreground base8  :extend t)
+   (magit-diff-base-highlight         :background base2  :foreground base8  :extend t)
+   (magit-diff-added                  :background base1  :foreground base8  :extend t)
+   (magit-diff-added-highlight        :background base5  :foreground base1  :extend t)
+   (magit-diff-removed                :background base1  :foreground base5  :extend t)
+   (magit-diff-removed-highlight      :background base3  :foreground base5  :extend t)
+   (magit-diff-context                :background bg-alt :foreground fg     :extend t)
+   (magit-diff-context-highlight      :background bg     :foreground fg     :extend t)
+   (magit-diff-file-heading           :foreground red    :weight 'bold      :extend t)
+   (magit-diff-file-heading-selection :background base6  :foreground bg     :weight 'bold :extend t)
+   (magit-diff-hunk-heading           :background base6  :foreground bg-alt :extend t)
+   (magit-diff-hunk-heading-highlight :background base7  :foreground bg     :weight 'bold :extend t)
+   (magit-header-line                 :background base6  :foreground base1  :weight 'bold)
    (magit-dimmed                      :foreground base5)
 
    ;; forge
@@ -166,7 +170,7 @@ Can be an integer to determine the exact padding."
    (completions-common-part :foreground base8 :weight 'bold :underline t)
 
    ;; corfu
-   (corfu-current :background red :foreground base0)
+   (corfu-current :background base1)
 
    ;; orderless
    (orderless-match-face-0 :weight 'bold :underline t)
@@ -193,7 +197,7 @@ Can be an integer to determine the exact padding."
    (eglot-highlight-symbol-face :background base2)
 
    ;; vertico
-   (vertico-current :background red :foreground base0)
+   (vertico-current :inherit 'hl-line)
 
    ;; modeline
    (mode-line
@@ -205,13 +209,13 @@ Can be an integer to determine the exact padding."
 
    ;; markdown
    (markdown-header-face :foreground base8 :weight 'bold)
-   (markdown-code-face   :background base2 :extend t)
+   (markdown-code-face   :inherit 'hl-line :extend t)
 
    ;; treemacs
    (treemacs-file-face :foreground fg-alt)
 
    ;; tooltip
-   (tooltip :background base2 :foreground fg-alt)))
+   (tooltip :inherit 'hl-line :background bg-alt)))
 
 (provide 'doom-deuill-mono-theme)
 ;;; doom-deuill-mono-theme.el ends here
