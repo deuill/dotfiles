@@ -81,10 +81,10 @@ c.window.title_format = "{current_title}"
 # Fonts.
 c.fonts.default_family = ["Iosevka"]
 c.fonts.default_size = "9pt"
-c.fonts.prompts = "9pt Iosevka"
-c.fonts.web.family.sans_serif = "IBM Plex Sans"
-c.fonts.web.family.serif = "IBM Plex Serif"
-c.fonts.web.family.fixed = "IBM Plex Mono"
+c.fonts.prompts = "9pt Iosevka Slab"
+c.fonts.web.family.sans_serif = "Noto Sans"
+c.fonts.web.family.serif = "Noto Serif"
+c.fonts.web.family.fixed = "Noto Mono"
 c.fonts.web.family.standard = c.fonts.web.family.sans_serif
 
 # Colors.

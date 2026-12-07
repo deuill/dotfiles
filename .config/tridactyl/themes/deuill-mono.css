@@ -14,11 +14,11 @@
 }
 
 :root {
-    --tridactyl-font-family: "IBM Plex Mono", monospace;
-    --tridactyl-font-family-sans: "IBM Plex Sans", sans-serif;
+    --tridactyl-font-family: "Iosevka Slab", monospace;
+    --tridactyl-font-family-sans: "Noto Sans", sans-serif;
     --tridactyl-cmdl-font-family: var(--tridactyl-font-family);
     --tridactyl-cmplt-font-family: var(--tridactyl-font-family);
-    --tridactyl-font-size: 16pt;
+    --tridactyl-font-size: 18pt;
 
     --tridactyl-bg: var(--base01);
     --tridactyl-fg: var(--base07);

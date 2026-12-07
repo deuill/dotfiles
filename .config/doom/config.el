@@ -27,11 +27,11 @@
  doom-theme 'doom-deuill-mono
 
  ;; Font definitions.
- doom-font                (font-spec :family "IBM Plex Mono"          :size 11)
- doom-big-font            (font-spec :family "IBM Plex Mono"          :size 18)
+ doom-font                (font-spec :family "Iosevka Slab"           :size 12)
+ doom-big-font            (font-spec :family "Iosevka Slab"           :size 18)
  doom-symbol-font         (font-spec :family "Symbols Nerd Font Mono" :size 12)
- doom-variable-pitch-font (font-spec :family "IBM Plex Serif"         :size 12)
- doom-serif-font          (font-spec :family "IBM Plex Serif"         :size 12)
+ doom-variable-pitch-font (font-spec :family "Noto Serif"             :size 12)
+ doom-serif-font          (font-spec :family "Noto Serif"             :size 12)
 
  ;; Column used as limit for various modes.
  fill-column 100
