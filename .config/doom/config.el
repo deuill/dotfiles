@@ -150,8 +150,11 @@
 (after! info
   (set-popup-rule! "^\\*info\\*" :side 'right :select t :quit 'current :slot 0 :width (+ fill-column 4)))
 
-(after! (json-mode evil)
+(after! (js evil)
   (evil-define-key 'normal js-json-mode-map (kbd "<tab>") 'evil-toggle-fold))
+
+(after! (json-ts-mode evil)
+  (evil-define-key 'normal json-ts-mode-map (kbd "<tab>") 'evil-toggle-fold))
 
 (after! kubernetes-overview
   (setq kubernetes-kubectl-executable "kubectl-socks"

@@ -95,7 +95,7 @@ Can be an integer to determine the exact padding."
   ;; --- faces ------------------------------
   (
    ;; base overrides
-   ((font-lock-function-name-face &override) :weight 'bold :inverse-video t)
+   ((font-lock-function-name-face &override) :slant 'italic :underline t)
    ((font-lock-type-face &override)          :weight 'bold :underline t)
    ((font-lock-comment-face &override)       :slant 'italic)
    ((font-lock-builtin-face &override)       :weight 'bold)
@@ -127,7 +127,7 @@ Can be an integer to determine the exact padding."
    (transient-key       :foreground red)
    (transient-key-noop  :foreground base5)
    (transient-key-stay  :inherit 'transient-key)
-   (transient-key-exit  :inherit 'transient-key :weight 'bold)
+   (transient-key-exit  :inherit 'transient-key :underline t)
    (transient-key-stack :inherit 'transient-key-exit)
 
    ;; diff
@@ -161,6 +161,11 @@ Can be an integer to determine the exact padding."
    (magit-diff-hunk-heading-highlight :background base7  :foreground bg     :weight 'bold :extend t)
    (magit-header-line                 :background base6  :foreground base1  :weight 'bold)
    (magit-dimmed                      :foreground base5)
+   (magit-tag                         :underline t)
+
+   ;; git-timemachine
+   (git-timemachine-minibuffer-detail-face :foreground base0 :weight 'bold)
+   (git-timemachine-minibuffer-author-face :foreground base1)
 
    ;; forge
    (forge-topic-unread  :weight 'bold :underline t)
