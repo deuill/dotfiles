@@ -95,17 +95,19 @@ Can be an integer to determine the exact padding."
   ;; --- faces ------------------------------
   (
    ;; base overrides
-   ((font-lock-function-name-face &override) :slant 'italic :underline t)
-   ((font-lock-type-face &override)          :weight 'bold :underline t)
+   ((font-lock-type-face &override)          :underline t)
    ((font-lock-comment-face &override)       :slant 'italic)
-   ((font-lock-builtin-face &override)       :weight 'bold)
    ((font-lock-constant-face &override)      :slant 'italic)
-   ((font-lock-string-face &override)        :slant 'italic)
    ((font-lock-number-face &override)        :slant 'italic)
+   ((font-lock-string-face &override)        :slant 'italic)
+   ((font-lock-builtin-face &override)       :weight 'bold)
    ((font-lock-keyword-face &override)       :weight 'bold)
    ((help-key-binding &override)             :background nil   :foreground red   :box nil)
    ((region &override)                       :background base0 :foreground base6 :inverse-video t)
-   (match                                    :background base7 :foreground base0)
+
+   ;; built-ins
+   (font-lock-function-call-face :foreground fg)
+   (match                        :background base7 :foreground base0)
 
    ;; I-search and I-edit
    (isearch-fail     :foreground red)
@@ -145,6 +147,16 @@ Can be an integer to determine the exact padding."
    (ediff-even-diff-B    :inherit 'ediff-odd-diff-B)
    (ediff-current-diff-A :background base3 :foreground base5 :extend t)
    (ediff-current-diff-B :background base5 :foreground base8 :extend t)
+
+   ;; eglot
+   (eglot-semantic-operator     :inherit 'font-lock-operator-face)
+   (eglot-semantic-definition   :inherit 'font-lock-variable-name-face)
+   (eglot-semantic-abstract     :inherit 'font-lock-variable-name-face)
+   (eglot-semantic-static       :inherit 'font-lock-variable-name-face)
+   (eglot-semantic-function     :inherit 'font-lock-function-call-face)
+   (eglot-semantic-method       :inherit 'font-lock-function-call-face)
+   (eglot-semantic-namespace    :inherit 'font-lock-variable-use-face)
+   (eglot-highlight-symbol-face :inherit 'hl-line)
 
    ;; magit
    (magit-diff-base                   :background base1  :foreground base8  :extend t)
@@ -197,9 +209,6 @@ Can be an integer to determine the exact padding."
    ;; line numbers
    ((line-number &override) :foreground base4)
    ((line-number-current-line &override) :foreground base3 :bold bold)
-
-   ;; eglot
-   (eglot-highlight-symbol-face :background base2)
 
    ;; vertico
    (vertico-current :inherit 'hl-line)
